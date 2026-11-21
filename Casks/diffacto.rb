@@ -1,6 +1,6 @@
 cask "diffacto" do
-  version "1.1.1"
-  sha256 "27e063b8c5a5a73d5309d260067d22deec2e9b951c15ca598103f65b310e1f02"
+  version "1.2.0"
+  sha256 "4b5e8c111c663e66e9080d01d1d1ce2e5fff51909fbeaac69c60465265abb256"
 
   url "https://downloads.diffacto.com/Diffacto-#{version}.dmg"
   name "Diffacto"
