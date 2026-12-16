@@ -1,9 +1,9 @@
 class Diffacto < Formula
   desc "Compare files, folders, media, data and more"
   homepage "https://diffacto.com/"
-  url "https://downloads.diffacto.com/diffacto-1.4.0-macos-arm64.tar.gz"
-  version "1.4.0"
-  sha256 "bbea2de86d79e7622088b8315e5a144b9b240e58a88116e4ab7936a06a1c4b24"
+  url "https://downloads.diffacto.com/diffacto-1.4.1-macos-arm64.tar.gz"
+  version "1.4.1"
+  sha256 "3743e95b83c1695faf93c57469f759d8365273905f060f6a815c98daa4367e13"
 
   on_macos do
     depends_on arch: :arm64
@@ -11,12 +11,12 @@ class Diffacto < Formula
 
   on_linux do
     on_intel do
-      url "https://downloads.diffacto.com/diffacto-1.4.0-linux-x64.tar.gz"
-      sha256 "c7b9a05c047c0933da974127b7e8aeffd5bca97854068650502351844ef47d3e"
+      url "https://downloads.diffacto.com/diffacto-1.4.1-linux-x64.tar.gz"
+      sha256 "43ab43780bdebe4b7bfe63b25690f23523f3a9cfe6dd50134343a8eef8f581c5"
     end
     on_arm do
-      url "https://downloads.diffacto.com/diffacto-1.4.0-linux-arm64.tar.gz"
-      sha256 "090d8fee4f5ee2a43b3f7517c827d206156fd827b5cf145dd992e33c28db791e"
+      url "https://downloads.diffacto.com/diffacto-1.4.1-linux-arm64.tar.gz"
+      sha256 "5be7042247155f5bba16b63c551272dc81e3733a02a9e3186f4dbb10940fe774"
     end
   end
 
